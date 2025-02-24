@@ -1,6 +1,6 @@
 Welcome to the MadsMauiBase wiki!
 
-## Utilities
+# Utilities
 ## InverseBooleanConverter
 Throughout Maui xaml, you can bind a Boolean value to the IsVisible, IsEnabled, IsClickable, etc properties of controls, layouts and cells. This allows you to control the action and visibility of those elements by setting the bound value from the ViewModel. Sometimes though, you need the opposite of the boolean value. This is where the InverseBooleanConverter comes in. 
 
